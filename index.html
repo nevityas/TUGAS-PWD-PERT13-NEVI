@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Hitung Volume Bangun Ruang</title>
+
+    <style>
+        body {
+            background-color: #ffe6f2;
+            font-family: "Poppins", Arial, sans-serif;
+            text-align: center;
+            padding-top: 50px;
+        }
+
+        h2 {
+            color: #b30059;
+            margin-bottom: 30px;
+        }
+
+        button {
+            width: 220px;
+            padding: 12px;
+            margin: 8px;
+            font-size: 16px;
+            border: none;
+            border-radius: 25px;
+            background-color: #ff99cc;
+            color: white;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #ff66b2;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h2>💗 Hitung Volume Bangun Ruang 💗</h2>
+
+    <button onclick="hitungBalok()">Balok</button><br>
+    <button onclick="hitungTabung()">Tabung</button><br>
+    <button onclick="hitungBola()">Bola</button><br>
+    <button onclick="hitungPrisma()">Prisma Segitiga</button><br>
+    <button onclick="hitungKerucut()">Kerucut</button>
+
+    <script>
+        function hitungBalok() {
+            let p = prompt("Masukkan Panjang:");
+            let l = prompt("Masukkan Lebar:");
+            let t = prompt("Masukkan Tinggi:");
+
+            let volume = p * l * t;
+            alert("Volume Balok = " + volume);
+        }
+
+        function hitungTabung() {
+            let r = prompt("Masukkan Jari-jari:");
+            let t = prompt("Masukkan Tinggi:");
+
+            let volume = 3.14 * r * r * t;
+            alert("Volume Tabung = " + volume);
+        }
+
+        function hitungBola() {
+            let r = prompt("Masukkan Jari-jari:");
+
+            let volume = 3.14 * r * r * r;
+            alert("Volume Bola = " + volume);
+        }
+
+        function hitungPrisma() {
+            let tinggiAlas = prompt("Masukkan Tinggi Alas:");
+            let panjangAlas = prompt("Masukkan Panjang Alas:");
+            let tinggiPrisma = prompt("Masukkan Tinggi Prisma:");
+
+            let volume = 0.5 * tinggiAlas * panjangAlas * tinggiPrisma;
+            alert("Volume Prisma Segitiga = " + volume);
+        }
+
+        function hitungKerucut() {
+            let r = prompt("Masukkan Jari-jari Alas:");
+            let t = prompt("Masukkan Tinggi Kerucut:");
+
+            let volume = (1/3) * 3.14 * r * r * t;
+            alert("Volume Kerucut = " + volume);
+        }
+    </script>
+
+</body>
+</html>
